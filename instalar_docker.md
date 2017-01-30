@@ -12,6 +12,9 @@ $> sudo apt-get update
 
 $> sudo apt-get install curl linux-image-extra-$(uname -r) linux-image-extra-virtual
 
+En trusty no es necesario porque ya viene en el repositorio en vez de ello:
+$> sudo apt-get install linux-lowlatency-lts-utopic
+
 $> sudo apt-get install apt-transport-https ca-certificates
 ```
 
@@ -31,11 +34,11 @@ $> sudo apt-get update
 ```
 Si tienes xenial 16.04) ejecuta:
 ```bash
-$> sudo apt-get -y install docker-engine=1.13.0-0~xenial
+$> sudo apt-get -y install docker-engine=1.13.0-0~ubuntu-xenial
 ```
 Si tienes trusty 14.04 ejecuta:
 ```bash
-$> sudo apt-get -y install docker-engine=1.13.0-0~trusty
+$> sudo apt-get -y install docker-engine=1.13.0-0~ubuntu-trusty
 ```
 
 # Comprobar
