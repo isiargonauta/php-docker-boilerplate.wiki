@@ -15,4 +15,4 @@ $> make select adlp tfg
 # Comprobar
 
 - No se produjo error.
-- Si se ejecuta 'git status' se encuentran modificados ficheros Dockerfile, docker-compose.yml y etc/environment.yml
+- Si se ejecuta 'ls -l' se encuentran modificados ficheros Dockerfile, docker-compose.yml y directorio etc/environment.yml con la fecha/hora del momento de ejecución.
