@@ -9,7 +9,7 @@ $> git clone --recursive https://github.com/isiargonauta/php-docker-boilerplate.
 Si por ejemplo se desea selecciona una pila Apache+PHP+Posgresql bajo debian Jessie.
 ```bash
 $> cd entornos_adlp
-$> make select adlp tfg (para una pila Apache+PHP+Posgresql bajo debian Jessie)
+$> make select adlp tfg
 ```
 
 # Comprobar
