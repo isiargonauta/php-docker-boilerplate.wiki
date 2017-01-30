@@ -20,6 +20,7 @@ application@7b3da95e8ea7:/app$> php composer.phar install
 application@7b3da95e8ea7:/app$> php app/console doctrine:database:create
 application@7b3da95e8ea7:/app$> php app/console doctrine:schema:update --force
 application@7b3da95e8ea7:/app$> php app/console doctrine:fixtures:load --fixtures=src/App/BackendBundle/
+application@7b3da95e8ea7:/app$> php app/console assets:install --symlink
 ```
 
 Y el panel de control la aplicación queda accesible en:
