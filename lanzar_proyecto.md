@@ -17,6 +17,21 @@ El comando anterior abre una shell en el contenedor. Ahora desde el contenedor s
 
 ```bash
 application@7b3da95e8ea7:/app$> php composer.phar install
+```
+**Ojo: ahora la base de datos no está en localhost y el mail lo intercepta mailhog así que hay cambiar algunas cosas en parameters.yml**
+
+```
+     database_driver: pdo_pgsql
+     database_host: postgres
+     database_port: 5432
+     ---
+     mailer_transport: sendmail
+     mailer_host: ~
+     mailer_user: root@localhost
+     mailer_password: ~
+```
+
+```bash
 application@7b3da95e8ea7:/app$> php app/console doctrine:database:create
 application@7b3da95e8ea7:/app$> php app/console doctrine:schema:update --force
 application@7b3da95e8ea7:/app$> php app/console doctrine:fixtures:load --fixtures=src/App/BackendBundle/
